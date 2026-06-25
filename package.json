@@ -1,0 +1,33 @@
+{
+  "name": "ui-explore-case-agent",
+  "version": "1.0.0",
+  "description": "A QA-focused UI exploration agent that generates test cases only from real Playwright exploration paths.",
+  "type": "module",
+  "bin": {
+    "ui-explore-case-agent": "dist/cli.js"
+  },
+  "scripts": {
+    "explore": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "keywords": [
+    "qa",
+    "playwright",
+    "ui-exploration",
+    "testcase"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.55.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.3",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

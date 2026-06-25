@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ExploreConfig",
+  "type": "object",
+  "required": ["target"],
+  "properties": {
+    "target": {
+      "type": "object",
+      "required": ["startUrl"],
+      "properties": {
+        "type": { "type": "string", "enum": ["web", "h5", "electron-webview"], "default": "web" },
+        "startUrl": { "type": "string", "format": "uri" },
+        "viewport": {
+          "type": "object",
+          "properties": {
+            "width": { "type": "integer", "default": 390 },
+            "height": { "type": "integer", "default": 844 },
+            "isMobile": { "type": "boolean", "default": false }
+          }
+        }
+      }
+    },
+    "auth": {
+      "type": "object",
+      "properties": {
+        "storageStatePath": { "type": "string" }
+      }
+    },
+    "exploration": {
+      "type": "object",
+      "properties": {
+        "maxDepth": { "type": "integer", "default": 3 },
+        "maxActions": { "type": "integer", "default": 50 },
+        "maxDurationMs": { "type": "integer", "default": 120000 },
+        "waitAfterActionMs": { "type": "integer", "default": 500 },
+        "stateStableTimeoutMs": { "type": "integer", "default": 3000 }
+      }
+    },
+    "safety": {
+      "type": "object",
+      "properties": {
+        "allowDestructiveActions": { "type": "boolean", "default": false },
+        "allowedKeywords": { "type": "array", "items": { "type": "string" } },
+        "blockedKeywords": { "type": "array", "items": { "type": "string" } },
+        "dangerKeywords": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "testData": {
+      "type": "object",
+      "properties": {
+        "defaultText": { "type": "string" },
+        "defaultNumber": { "type": "string" },
+        "defaultEmail": { "type": "string", "format": "email" }
+      }
+    },
+    "output": {
+      "type": "object",
+      "properties": {
+        "dir": { "type": "string" },
+        "markdown": { "type": "boolean" },
+        "json": { "type": "boolean" },
+        "screenshots": { "type": "boolean" }
+      }
+    }
+  }
+}

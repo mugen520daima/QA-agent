@@ -1,0 +1,53 @@
+{
+  "states": [
+    {
+      "stateId": "state_001",
+      "url": "https://example.com",
+      "title": "Example Domain",
+      "visibleText": ["Example Domain", "This domain is for use in illustrative examples in documents.", "More information..."],
+      "interactiveElements": [
+        {
+          "elementId": "el_001",
+          "type": "link",
+          "text": "More information...",
+          "ariaLabel": "",
+          "placeholder": "",
+          "selector": "a:nth-of-type(1)",
+          "tagName": "a",
+          "role": "",
+          "href": "https://www.iana.org/domains/reserved",
+          "isVisible": true,
+          "isEnabled": true,
+          "riskLevel": "safe",
+          "actionType": "click"
+        }
+      ],
+      "screenshotPath": "./screenshots/state_001.png",
+      "stateHash": "a1b2c3d4e5f60001",
+      "createdAt": "2026-06-22T10:00:00.000Z"
+    },
+    {
+      "stateId": "state_002",
+      "url": "https://www.iana.org/help/example-domains",
+      "title": "Example Domains",
+      "visibleText": ["Example Domains"],
+      "interactiveElements": [],
+      "screenshotPath": "./screenshots/state_002.png",
+      "stateHash": "b3c4d5e6f7081234",
+      "createdAt": "2026-06-22T10:00:02.000Z"
+    }
+  ],
+  "transitions": [
+    {
+      "transitionId": "tr_001",
+      "fromStateId": "state_001",
+      "toStateId": "state_002",
+      "actionId": "act_001",
+      "actionType": "click",
+      "targetText": "More information...",
+      "selector": "a:nth-of-type(1)",
+      "status": "success",
+      "timestamp": "2026-06-22T10:00:01.000Z"
+    }
+  ]
+}

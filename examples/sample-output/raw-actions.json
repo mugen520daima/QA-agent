@@ -1,0 +1,16 @@
+[
+  {
+    "actionId": "act_001",
+    "actionType": "click",
+    "targetText": "More information...",
+    "selector": "a:nth-of-type(1)",
+    "beforeStateId": "state_001",
+    "afterStateId": "state_002",
+    "riskLevel": "safe",
+    "executed": true,
+    "status": "success",
+    "durationMs": 520,
+    "depth": 0,
+    "timestamp": "2026-06-22T10:00:01.000Z"
+  }
+]

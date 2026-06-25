@@ -1,0 +1,78 @@
+{
+  "target": {
+    "type": "web",
+    "startUrl": "https://example.com",
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "isMobile": true
+    }
+  },
+  "auth": {
+    "storageStatePath": ""
+  },
+  "exploration": {
+    "maxDepth": 2,
+    "maxActions": 20,
+    "maxDurationMs": 120000,
+    "waitAfterActionMs": 500,
+    "stateStableTimeoutMs": 3000
+  },
+  "safety": {
+    "allowDestructiveActions": false,
+    "allowedKeywords": [
+      "搜索",
+      "查询",
+      "Search"
+    ],
+    "blockedKeywords": [
+      "删除",
+      "确认删除",
+      "支付",
+      "提交",
+      "发布",
+      "发送",
+      "转账",
+      "注销",
+      "退出登录",
+      "清空",
+      "审批通过",
+      "拒绝"
+    ],
+    "dangerKeywords": [
+      "删除",
+      "确认删除",
+      "支付",
+      "提交",
+      "发布",
+      "发送",
+      "转账",
+      "注销",
+      "退出登录",
+      "清空",
+      "审批通过",
+      "拒绝",
+      "delete",
+      "remove",
+      "pay",
+      "purchase",
+      "transfer",
+      "logout",
+      "sign out",
+      "clear",
+      "submit",
+      "publish"
+    ]
+  },
+  "testData": {
+    "defaultText": "UI Explore Agent 测试输入",
+    "defaultNumber": "123",
+    "defaultEmail": "qa-test@example.com"
+  },
+  "output": {
+    "dir": "./explore-output",
+    "markdown": true,
+    "json": true,
+    "screenshots": true
+  }
+}

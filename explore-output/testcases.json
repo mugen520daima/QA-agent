@@ -1,0 +1,739 @@
+{
+  "meta": {
+    "agent": "UI Explore Case Agent",
+    "version": "1.0.0",
+    "targetUrl": "https://example.com",
+    "generatedAt": "2026-06-22T11:44:44.549Z",
+    "maxDepth": 1,
+    "maxActions": 5
+  },
+  "summary": {
+    "statesVisited": 2,
+    "actionsExecuted": 1,
+    "testCasesGenerated": 1,
+    "issuesFound": 0,
+    "riskPendingActions": 0
+  },
+  "testCases": [
+    {
+      "caseId": "TC_001",
+      "title": "点击「Learn more」",
+      "priority": "P1",
+      "type": "navigation",
+      "status": "executable",
+      "preconditions": [
+        "用户可访问目标页面: https://example.com"
+      ],
+      "testData": [],
+      "steps": [
+        {
+          "stepNo": 1,
+          "action": "点击「Learn more」",
+          "sourceStateId": "state_001",
+          "targetStateId": "state_002",
+          "selector": "body:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(2) > a:nth-of-type(1)",
+          "actionId": "act_001"
+        }
+      ],
+      "expectedResults": [
+        "页面进入探索记录中的目标状态",
+        "当前 URL: https://www.iana.org/help/example-domains",
+        "页面标题: Example Domains",
+        "页面可见文本包含: Domains"
+      ],
+      "evidence": {
+        "pathIds": [
+          "act_001"
+        ],
+        "screenshots": [
+          "./screenshots/state_001.png",
+          "./screenshots/state_002.png"
+        ]
+      },
+      "uncertainties": []
+    }
+  ],
+  "issues": [],
+  "stateGraph": {
+    "states": [
+      {
+        "stateId": "state_001",
+        "url": "https://example.com/",
+        "title": "Example Domain",
+        "visibleText": [
+          "Example Domain",
+          "This domain is for use in documentation examples without needing permission. Avoid use in operations.",
+          "Learn more"
+        ],
+        "interactiveElements": [
+          {
+            "type": "link",
+            "text": "Learn more",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "body:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(2) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://iana.org/domains/example",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 78,
+              "y": 259,
+              "width": 82,
+              "height": 18
+            },
+            "actionType": "click",
+            "elementId": "el_001",
+            "riskLevel": "safe"
+          }
+        ],
+        "screenshotPath": "./screenshots/state_001.png",
+        "stateHash": "31fb5580f59a16c9",
+        "createdAt": "2026-06-22T11:44:36.751Z"
+      },
+      {
+        "stateId": "state_002",
+        "url": "https://www.iana.org/help/example-domains",
+        "title": "Example Domains",
+        "visibleText": [
+          "Domains",
+          "Protocols",
+          "Numbers",
+          "About",
+          "Example Domains",
+          "As described in RFC 2606 and RFC 6761, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be u…",
+          "We provide a web service on the example domain hosts to provide basic information on the purpose of the domain. These web services are provided as best effort, …",
+          "Further Reading",
+          "IANA-managed Reserved Domains",
+          "Last revised 2017-05-13.",
+          "Domain Names",
+          "Root Zone Registry",
+          ".INT Registry",
+          ".ARPA Registry",
+          "IDN Repository",
+          "Number Resources",
+          "Abuse Information",
+          "Protocols",
+          "Protocol Registries",
+          "Time Zone Database",
+          "About Us",
+          "News",
+          "Performance",
+          "Excellence",
+          "Archive",
+          "Contact Us",
+          "The IANA functions coordinate the Internet’s globally unique identifiers, and are provided by Public Technical Identifiers, an affiliate of ICANN.",
+          "Privacy Policy",
+          "Terms of Service"
+        ],
+        "interactiveElements": [
+          {
+            "type": "link",
+            "text": "https://www.iana.org/",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#logo > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 25,
+              "y": 52,
+              "width": 176,
+              "height": 22
+            },
+            "actionType": "click",
+            "elementId": "el_001",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Domains",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#header > div:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/domains",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 25,
+              "y": 93,
+              "width": 67,
+              "height": 30
+            },
+            "actionType": "click",
+            "elementId": "el_002",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Protocols",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#header > div:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(2) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/protocols",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 96,
+              "y": 93,
+              "width": 82,
+              "height": 30
+            },
+            "actionType": "click",
+            "elementId": "el_003",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Numbers",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#header > div:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(3) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/numbers",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 182,
+              "y": 93,
+              "width": 82,
+              "height": 30
+            },
+            "actionType": "click",
+            "elementId": "el_004",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "About",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#header > div:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(4) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/about",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 268,
+              "y": 93,
+              "width": 57,
+              "height": 30
+            },
+            "actionType": "click",
+            "elementId": "el_005",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "RFC 2606",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#body > article:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/go/rfc2606",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 143,
+              "y": 210,
+              "width": 69,
+              "height": 22
+            },
+            "actionType": "click",
+            "elementId": "el_006",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "RFC 6761",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#body > article:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1) > a:nth-of-type(2)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/go/rfc6761",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 249,
+              "y": 210,
+              "width": 69,
+              "height": 22
+            },
+            "actionType": "click",
+            "elementId": "el_007",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "IANA-managed Reserved Domains",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#body > article:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/domains/reserved",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 57,
+              "y": 681,
+              "width": 259,
+              "height": 22
+            },
+            "actionType": "click",
+            "elementId": "el_008",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Domain Names",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/domains",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 25,
+              "y": 800,
+              "width": 92,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_009",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Root Zone Registry",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/domains/root",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 153,
+              "y": 800,
+              "width": 107,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_010",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": ".INT Registry",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(2) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/domains/int",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 270,
+              "y": 800,
+              "width": 72,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_011",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": ".ARPA Registry",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(3) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/domains/arpa",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 153,
+              "y": 817,
+              "width": 82,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_012",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "IDN Repository",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(4) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/domains/idn-tables",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 245,
+              "y": 817,
+              "width": 85,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_013",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Number Resources",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/numbers",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 25,
+              "y": 844,
+              "width": 113,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_014",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Abuse Information",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/abuse",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 153,
+              "y": 844,
+              "width": 106,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_015",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Protocols",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/protocols",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 25,
+              "y": 871,
+              "width": 56,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_016",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Protocol Registries",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/protocols",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 153,
+              "y": 871,
+              "width": 105,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_017",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Time Zone Database",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(2) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/time-zones",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 153,
+              "y": 888,
+              "width": 116,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_018",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "About Us",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/about",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 25,
+              "y": 915,
+              "width": 55,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_019",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "News",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/news",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 153,
+              "y": 915,
+              "width": 31,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_020",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Performance",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(2) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/performance",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 194,
+              "y": 915,
+              "width": 73,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_021",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Excellence",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(3) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/about/excellence",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 277,
+              "y": 915,
+              "width": 58,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_022",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Archive",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(4) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/archive",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 153,
+              "y": 932,
+              "width": 42,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_023",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Contact Us",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#footer > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(5) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.iana.org/contact",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 205,
+              "y": 932,
+              "width": 61,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_024",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Public Technical Identifiers",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#custodian > p:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://pti.icann.org/",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 25,
+              "y": 996,
+              "width": 316,
+              "height": 34
+            },
+            "actionType": "click",
+            "elementId": "el_025",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "ICANN",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#custodian > p:nth-of-type(1) > a:nth-of-type(2)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.icann.org/",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 171,
+              "y": 1013,
+              "width": 40,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_026",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Privacy Policy",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#legalnotice > ul:nth-of-type(1) > li:nth-of-type(1) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.icann.org/privacy/policy",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 25,
+              "y": 1054,
+              "width": 82,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_027",
+            "riskLevel": "safe"
+          },
+          {
+            "type": "link",
+            "text": "Terms of Service",
+            "ariaLabel": "",
+            "placeholder": "",
+            "selector": "div#legalnotice > ul:nth-of-type(1) > li:nth-of-type(2) > a:nth-of-type(1)",
+            "tagName": "a",
+            "role": "",
+            "href": "https://www.icann.org/privacy/tos",
+            "isVisible": true,
+            "isEnabled": true,
+            "boundingBox": {
+              "x": 117,
+              "y": 1054,
+              "width": 98,
+              "height": 17
+            },
+            "actionType": "click",
+            "elementId": "el_028",
+            "riskLevel": "safe"
+          }
+        ],
+        "screenshotPath": "./screenshots/state_002.png",
+        "stateHash": "47a50fa60cb5195b",
+        "createdAt": "2026-06-22T11:44:44.549Z"
+      }
+    ],
+    "transitions": [
+      {
+        "transitionId": "tr_001",
+        "fromStateId": "state_001",
+        "toStateId": "state_002",
+        "actionId": "act_001",
+        "actionType": "click",
+        "targetText": "Learn more",
+        "selector": "body:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(2) > a:nth-of-type(1)",
+        "status": "success",
+        "timestamp": "2026-06-22T11:44:44.549Z"
+      }
+    ]
+  }
+}

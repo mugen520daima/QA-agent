@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "agent": "UI Explore Case Agent",
+    "version": "1.0.0",
+    "targetUrl": "https://example.com",
+    "generatedAt": "2026-06-22T10:00:00.000Z",
+    "maxDepth": 2,
+    "maxActions": 20
+  },
+  "summary": {
+    "statesVisited": 2,
+    "actionsExecuted": 1,
+    "testCasesGenerated": 1,
+    "issuesFound": 0,
+    "riskPendingActions": 0
+  },
+  "testCases": [
+    {
+      "caseId": "TC_001",
+      "title": "点击「More information...」",
+      "priority": "P1",
+      "type": "navigation",
+      "status": "executable",
+      "preconditions": [
+        "用户可访问目标页面: https://example.com"
+      ],
+      "testData": [],
+      "steps": [
+        {
+          "stepNo": 1,
+          "action": "点击「More information...」",
+          "sourceStateId": "state_001",
+          "targetStateId": "state_002",
+          "selector": "a:nth-of-type(1)",
+          "actionId": "act_001"
+        }
+      ],
+      "expectedResults": [
+        "页面进入探索记录中的目标状态",
+        "当前 URL: https://www.iana.org/help/example-domains",
+        "页面标题: Example Domains"
+      ],
+      "evidence": {
+        "pathIds": ["act_001"],
+        "screenshots": ["./screenshots/state_001.png", "./screenshots/state_002.png"]
+      },
+      "uncertainties": []
+    }
+  ],
+  "issues": [],
+  "stateGraph": {
+    "states": [],
+    "transitions": []
+  }
+}
